@@ -318,13 +318,13 @@ these parameters and retraining.
 ## 9. Citation
 
 ```bibtex
-@inproceedings{
-yu2026equineinspired,
-title={Equine-Inspired Vision System: Partially Self-supervised 360{\textdegree} Stereo Panoramic Depth Estimation},
-author={Han Yu and Jianfeng Li and Shigang Li},
-booktitle={Eighteenth Asian Conference on Computer Vision},
-year={2026},
-url={https://openreview.net/forum?id=Koe6h9l5w1}
+@InProceedings{Yu_2026_ACCV,
+    author    = {Yu, Han and Li, Jianfeng and Li, Shigang},
+    title     = {Equine-Inspired Vision System: Partially Self-supervised 360deg Stereo Panoramic Depth Estimation},
+    booktitle = {Proceedings of the Asian Conference on Computer Vision (ACCV)},
+    month     = {December},
+    year      = {2026},
+    pages     = {784-801}
 }
 ```
 
